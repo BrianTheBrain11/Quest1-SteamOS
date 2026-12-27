@@ -28,6 +28,7 @@ words of somebody who uses the headset. A release's text shows the lines that th
 - **The PC app's own versions**, stable or test, chosen in its settings apart from the headset's
 - **The PC app says when it was updated**, and to which version
 - **Encore runs the oldest Quest games too**, those made in 32-bit, such as Oculus First Contact
+- **Small PC games on the headset itself** (experimental): choose "Proton with DXVK-Sarek" in a game's properties, Compatibility. Few games were tried, and large ones do not fit
 
 ## Fixes
 
